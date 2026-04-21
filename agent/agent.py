@@ -1,7 +1,8 @@
 import json
+from pathlib import Path
 from mock_llm import mock_claude
 
-CROSSWALK_PATH = "../crosswalk/iam_crosswalk.json"
+CROSSWALK_PATH = Path(__file__).parent.parent / "crosswalk" / "iam_crosswalk.json"
 
 TEST_UITKOMST = (
     "Control test IAM Q4: 2 van 5 accounts niet gereviewed. Status: FAIL"
